@@ -109,5 +109,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/tobagin/digger.git
-        tag: v2.9.3
-        commit: 866cac820ec8dac8a39d61b0c22063cc65fb3086
+        tag: v2.10.0
+        commit: 63500f0fd7e7976e2a261ca57aef241e0ecb89f5
