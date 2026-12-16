@@ -53,8 +53,8 @@ modules:
     buildsystem: autotools
     sources:
       - type: archive
-        url: https://downloads.isc.org/isc/bind9/9.20.31/bind-9.20.31.tar.xz
-        sha256: 9bfecd503ec79209d321053689c794da9f8dba993a24e9cd6bd7aa87cdf4122f
+        url: https://downloads.isc.org/isc/bind9/9.21.29/bind-9.21.29.tar.xz
+        sha256: b95262b9040a388cb153385a0923e3153de35a6f521118a506a20058fdc6e149
         x-checker-data:
           type: anitya
           project-id: 383859
